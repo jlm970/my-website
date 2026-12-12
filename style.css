@@ -204,6 +204,8 @@ section:nth-of-type(even) { background: var(--navy-2); }
 
 .coaches { margin-top: 2.5rem; }
 .coaches h3 { color: var(--sky); }
+.coaches .roster { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.coaches .player .name { font-size: 1.1rem; }
 
 /* ---------- Schedule ---------- */
 .table-wrap { overflow-x: auto; }
