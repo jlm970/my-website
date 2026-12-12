@@ -170,7 +170,7 @@ section:nth-of-type(even) { background: var(--navy-2); }
   color: var(--sky);
   font-size: 1.5rem;
 }
-.hero .hero-motto { margin: 1.25rem auto 0; color: var(--sky); }
+.hero .hero-motto { margin: 1.25rem auto 1.75rem; color: var(--sky); }
 .hero .hero-motto + p { margin-top: 0.25rem; }
 
 /* ---------- Roster ---------- */
