@@ -336,29 +336,132 @@ table.tourn td:first-child { white-space: nowrap; }
 .donate-hero h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); margin: 0; }
 .donate-hero p { color: var(--muted); max-width: 640px; margin: 1rem auto 0; }
 
-.tiers {
+.uses {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 1rem;
 }
-.tier {
+.use {
+  background: var(--navy-3);
+  border-left: 4px solid var(--sky);
+  border-radius: 4px;
+  padding: 1.1rem 1.2rem;
+}
+.use h3 { margin: 0 0 0.3rem; font-size: 1rem; color: var(--sky); }
+.use p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+
+.levels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.1rem;
+}
+.level {
+  position: relative;
   background: var(--navy-3);
   border-top: 5px solid var(--sky);
   border-radius: 6px;
-  padding: 1.6rem;
+  padding: 1.4rem 1.2rem 1.3rem;
   text-align: center;
+  display: flex;
+  flex-direction: column;
 }
-.tier .amount {
+.level.featured { box-shadow: 0 0 0 2px var(--sky); }
+.level .avail {
+  align-self: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--navy);
+  background: var(--sky);
+  padding: 0.15rem 0.6rem;
+  border-radius: 3px;
+  margin-bottom: 0.8rem;
+}
+.level h3 { margin: 0; font-size: 1.1rem; line-height: 1.25; min-height: 2.5em; display: flex; align-items: center; justify-content: center; }
+.level .amount { height: 2.6rem; display: flex; align-items: center; justify-content: center; }
+.level .amount.small { font-size: 1.6rem; }
+@media (max-width: 640px) { .level h3 { min-height: 0; } }
+.level .sub { color: var(--muted); font-size: 0.85rem; min-height: 1.3em; }
+.level .amount {
   font-family: "Saira", sans-serif;
   font-style: italic;
   font-weight: 800;
-  font-size: 2.4rem;
+  font-size: 2rem;
   color: var(--sky);
+  margin: 0.6rem 0 0.8rem;
 }
-.tier h3 { margin: 0.25rem 0 0.5rem; }
-.tier p { color: var(--muted); margin: 0; }
+.level ul {
+  list-style: none;
+  padding: 0.8rem 0 0;
+  margin: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  text-align: left;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.level li { padding-left: 1.1rem; position: relative; margin-bottom: 0.45rem; line-height: 1.4; }
+.level li::before { content: "✓"; position: absolute; left: 0; color: var(--sky); font-weight: 700; }
 
-.donate-cta { text-align: center; margin-top: 2.5rem; }
+.donate-cta .actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 1.2rem; }
+.donate-cta p { color: var(--muted); max-width: 620px; margin: 0.5rem auto 0; }
+
+.nonprofit {
+  margin-top: 3rem;
+  background: rgba(0, 212, 245, 0.07);
+  border-left: 4px solid var(--sky);
+  border-radius: 4px;
+  padding: 1.1rem 1.3rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.nonprofit strong { color: var(--white); }
+
+/* ---------- Supporters ---------- */
+.thanks h1 { font-size: clamp(3rem, 10vw, 6rem); line-height: 1; }
+.thanks .thanks-sub {
+  font-family: "Saira", sans-serif;
+  font-style: italic;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--sky);
+  font-size: clamp(1.2rem, 3vw, 1.7rem);
+  margin-top: 0.3rem;
+}
+.partners {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+.partner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--navy-3);
+  border: 1px solid rgba(0, 212, 245, 0.25);
+  border-radius: 8px;
+  padding: 2rem 1.75rem;
+  min-height: 150px;
+  transition: border-color 0.2s;
+}
+.partner:hover { border-color: var(--sky); }
+.partner img { max-width: 100%; max-height: 80px; object-fit: contain; }
+.families {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 0.9rem;
+}
+.family {
+  background: var(--navy-3);
+  border-left: 4px solid var(--sky);
+  border-radius: 4px;
+  padding: 0.9rem 1.1rem;
+  font-weight: 700;
+}
+.family.empty { color: var(--muted); font-weight: 400; font-style: italic; border-left-style: dashed; }
+
+.donate-cta { text-align: center; margin-top: 3rem; }
 
 /* ---------- Footer ---------- */
 footer {
