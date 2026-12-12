@@ -365,6 +365,8 @@ table.tourn td:first-child { white-space: nowrap; }
   display: flex;
   flex-direction: column;
 }
+.level .avail.spacer { visibility: hidden; height: 1.5rem; padding: 0; }
+@media (max-width: 640px) { .level .avail.spacer { display: none; } }
 .level.featured { box-shadow: 0 0 0 2px var(--sky); }
 .level .avail {
   align-self: center;
