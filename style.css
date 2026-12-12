@@ -147,6 +147,18 @@ section:nth-of-type(even) { background: var(--navy-2); }
 .card h3 { margin: 0 0 0.5rem; color: var(--sky); font-size: 1.15rem; }
 .card p { margin: 0; color: var(--muted); }
 
+.motto, .hero .hero-motto {
+  font-family: "Saira", sans-serif;
+  font-style: italic;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--sky);
+  font-size: 1.5rem;
+}
+.hero .hero-motto { margin: 1.25rem auto 0; color: var(--sky); }
+.hero .hero-motto + p { margin-top: 0.25rem; }
+
 /* ---------- Roster ---------- */
 .roster {
   display: grid;
