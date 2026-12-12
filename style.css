@@ -93,11 +93,43 @@ nav .btn { color: var(--navy); }
 }
 
 /* ---------- Hero ---------- */
+.hero, .donate-hero {
+  position: relative;
+  isolation: isolate;
+}
+.hero::before, .donate-hero::before {
+  /* faint stars */
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image:
+    radial-gradient(1.5px 1.5px at 8% 18%, rgba(255,255,255,0.55), transparent),
+    radial-gradient(1px 1px at 17% 42%, rgba(255,255,255,0.4), transparent),
+    radial-gradient(1.5px 1.5px at 28% 12%, rgba(255,255,255,0.45), transparent),
+    radial-gradient(1px 1px at 39% 30%, rgba(255,255,255,0.35), transparent),
+    radial-gradient(1px 1px at 63% 16%, rgba(255,255,255,0.4), transparent),
+    radial-gradient(1.5px 1.5px at 74% 38%, rgba(255,255,255,0.5), transparent),
+    radial-gradient(1px 1px at 84% 10%, rgba(255,255,255,0.4), transparent),
+    radial-gradient(1.5px 1.5px at 93% 28%, rgba(255,255,255,0.45), transparent),
+    radial-gradient(1px 1px at 52% 6%, rgba(255,255,255,0.35), transparent);
+}
+.hero::after, .donate-hero::after {
+  /* Colorado mountain range */
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 150px;
+  z-index: -1;
+  background: url("assets/mountains.svg") center bottom / auto 100% repeat-x;
+  pointer-events: none;
+}
 .hero {
   text-align: center;
-  padding: 3.5rem 1.25rem 4rem;
+  padding: 3.5rem 1.25rem 9rem;
   background: var(--navy);
-  border-bottom: 1px solid rgba(0, 212, 245, 0.2);
 }
 .hero img { width: min(760px, 100%); height: auto; }
 .hero p {
@@ -261,6 +293,8 @@ section:nth-of-type(even) { background: var(--navy-2); }
 .bio { margin: 0.4rem 0 0; color: var(--muted); font-size: 0.95rem; line-height: 1.5; }
 
 @media (max-width: 640px) {
+  .hero::after, .donate-hero::after { height: 100px; }
+  .hero, .donate-hero { padding-bottom: 6.5rem; }
   .pgrid { grid-template-columns: repeat(2, 1fr); gap: 0.8rem; }
   .coach-grid { grid-template-columns: 1fr 1fr; }
   .pname { font-size: 1.05rem; }
@@ -318,7 +352,7 @@ table.tourn td:first-child { white-space: nowrap; }
 .note { color: var(--muted); font-size: 0.95rem; margin-top: 1rem; }
 
 /* ---------- Donate page ---------- */
-.donate-hero { text-align: center; padding: 4rem 1.25rem 2rem; }
+.donate-hero { text-align: center; padding: 4rem 1.25rem 9rem; }
 .donate-hero h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); margin: 0; }
 .donate-hero p { color: var(--muted); max-width: 640px; margin: 1rem auto 0; }
 
@@ -348,11 +382,22 @@ table.tourn td:first-child { white-space: nowrap; }
 
 /* ---------- Footer ---------- */
 footer {
+  position: relative;
   border-top: 3px solid var(--sky);
   padding: 2rem 1.25rem;
   text-align: center;
   color: var(--muted);
   font-size: 0.95rem;
+}
+footer::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -63px;
+  height: 60px;
+  background: url("assets/ridgeline.svg") bottom / 100% 100% no-repeat;
+  pointer-events: none;
 }
 footer .ig-link { color: var(--white); gap: 0.5rem; text-decoration: none; font-weight: 700; }
 footer .ig-link:hover { color: var(--sky); }
