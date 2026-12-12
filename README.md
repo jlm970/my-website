@@ -9,4 +9,4 @@ Website for Thin Air Baseball Club.
 - `style.css`: colors and layout (navy `#010a2a`, sky blue `#00d4f5`, white)
 - `assets/logo.png`: club logo
 
-Spots to fill in are marked with `TODO` in the HTML files (Instagram link, donation link, roster, schedule, About text).
+Spots to fill in are marked with `TODO` in the HTML files (donation link, roster, schedule, About text).
