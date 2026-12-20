@@ -365,6 +365,18 @@ table.tourn td:first-child { white-space: nowrap; }
   display: flex;
   flex-direction: column;
 }
+.level.sold-out, .level.featured.sold-out { box-shadow: none; border-top-color: rgba(229, 72, 77, 0.8); }
+.level.sold-out > *:not(.avail) { opacity: 0.45; }
+.level.sold-out .amount { text-decoration: line-through; text-decoration-thickness: 3px; }
+.level.sold-out .avail { background: #e5484d; color: var(--white); }
+.level.sold-out::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 6px;
+  background: linear-gradient(to top right, transparent calc(50% - 2px), #e5484d calc(50% - 2px), #e5484d calc(50% + 2px), transparent calc(50% + 2px));
+  pointer-events: none;
+}
 .level .avail.spacer { visibility: hidden; height: 1.5rem; padding: 0; }
 @media (max-width: 640px) { .level .avail.spacer { display: none; } }
 .level.featured { box-shadow: 0 0 0 2px var(--sky); }
